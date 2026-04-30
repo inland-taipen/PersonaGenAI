@@ -4,7 +4,7 @@
 
 import { PERSONAS, PERSONA_ORDER } from "./personas.js?v=3";
 import { callAPI } from "./api.js?v=3";
-import { GEMINI_API_KEY, GROQ_API_KEY, PROVIDER } from "./config.js?v=3";
+import { GROQ_API_KEY } from "./config.js?v=3";
 
 // ────────────────────────────────────────────────
 // State
@@ -281,13 +281,11 @@ async function sendMessage(text) {
 
   try {
     const persona = PERSONAS[activePersona];
-    const apiKey = PROVIDER === "groq" ? GROQ_API_KEY : GEMINI_API_KEY;
     const response = await callAPI(
-      PROVIDER,
       persona.systemPrompt,
       conversationHistory,
       content,
-      apiKey
+      GROQ_API_KEY
     );
 
     hideTypingIndicator();
