@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chat with Scaler Academy's founders and instructors — Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra — powered by AI." />
+  <title>Scaler Minds — Persona AI Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main App -->
+  <div class="app-container" id="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Scaler Minds</span>
+        </div>
+        <p class="sidebar-tagline">Chat with the builders of India's top tech school</p>
+      </div>
+
+      <nav class="persona-nav" role="navigation" aria-label="Persona selector">
+        <p class="nav-label">Choose a Persona</p>
+
+        <button class="persona-btn active" id="btn-anshuman" data-persona="anshuman" aria-pressed="true">
+          <div class="persona-avatar anshuman-avatar">AS</div>
+          <div class="persona-info">
+            <span class="persona-name">Anshuman Singh</span>
+            <span class="persona-role">Co-founder, Scaler & InterviewBit</span>
+          </div>
+          <div class="persona-indicator"></div>
+        </button>
+
+        <button class="persona-btn" id="btn-abhimanyu" data-persona="abhimanyu" aria-pressed="false">
+          <div class="persona-avatar abhimanyu-avatar">AB</div>
+          <div class="persona-info">
+            <span class="persona-name">Abhimanyu Saxena</span>
+            <span class="persona-role">Co-founder, Scaler & InterviewBit</span>
+          </div>
+          <div class="persona-indicator"></div>
+        </button>
+
+        <button class="persona-btn" id="btn-kshitij" data-persona="kshitij" aria-pressed="false">
+          <div class="persona-avatar kshitij-avatar">KM</div>
+          <div class="persona-info">
+            <span class="persona-name">Kshitij Mishra</span>
+            <span class="persona-role">Head of Instructors, Scaler</span>
+          </div>
+          <div class="persona-indicator"></div>
+        </button>
+      </nav>
+
+
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-area">
+      <!-- Chat Header -->
+      <header class="chat-header">
+        <div class="active-persona-display">
+          <div class="active-avatar anshuman-avatar" id="active-avatar">AS</div>
+          <div class="active-persona-info">
+            <h1 class="active-name" id="active-name">Anshuman Singh</h1>
+            <span class="active-status">
+              <span class="status-dot"></span>
+              <span id="active-role">Co-founder of Scaler & InterviewBit · Ex-Facebook</span>
+            </span>
+          </div>
+        </div>
+        <button id="clear-chat-btn" class="btn-ghost btn-sm" title="Clear conversation">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+          New Chat
+        </button>
+      </header>
+
+      <!-- Messages -->
+      <div class="messages-container" id="messages-container" role="log" aria-live="polite" aria-label="Chat messages">
+        <!-- Welcome message injected by JS -->
+      </div>
+
+      <!-- Suggestion Chips -->
+      <div class="suggestions-bar" id="suggestions-bar">
+        <div class="suggestions-scroll" id="suggestions-scroll">
+          <!-- Chips injected by JS -->
+        </div>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="message-input"
+            class="message-input"
+            placeholder="Ask anything..."
+            rows="1"
+            maxlength="2000"
+            aria-label="Message input"
+          ></textarea>
+          <button id="send-btn" class="send-btn" aria-label="Send message" disabled>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+        <p class="input-footer">AI responses may not reflect the actual views of these individuals.</p>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js?v=3"></script>
+</body>
+</html>

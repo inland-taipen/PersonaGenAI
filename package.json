@@ -1,0 +1,12 @@
+{
+  "name": "scaler-persona-chatbot",
+  "version": "1.0.0",
+  "description": "Persona-based AI chatbot for Scaler Academy — featuring Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra",
+  "scripts": {
+    "dev": "npx serve . -p 5173",
+    "start": "npx serve . -p 3000"
+  },
+  "keywords": ["scaler", "chatbot", "ai", "persona"],
+  "author": "Anika",
+  "license": "MIT"
+}
